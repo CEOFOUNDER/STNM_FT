@@ -1,18 +1,18 @@
 # STNM Daily Traffic Brief
 
-Generated: 2026-11-30T20:28:25.447Z
+Generated: 2026-12-02T02:01:00.557Z
 
 ## Theme
 
-Controls and governance
+Programme oversight
 
 ## Buyer Problem
 
-Finance AI risk increases when controls are added after the pilot rather than designed into the workflow.
+AI activity can increase while measurable Finance value remains fragmented.
 
 ## Proof Angle
 
-Trust is created by evidence: decision rights, escalation rules, audit trail and quality checks.
+Oversight should track adoption health, quality, time saved, controls strengthened and decisions improved.
 
 ## Operating Rule
 
@@ -24,43 +24,7 @@ https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
 
 ## Ready Posts
 
-### 1. Controls and governance
-
-Before funding another AI Finance pilot, ask whether it will materially reduce a named Finance pain.
-
-CFO pain map: Layer 2 - what drains your team.
-
-Problem to solve: FP&A disconnected from operations.
-
-Practical move: connect planning drivers to operational reality so AI improves judgement rather than producing isolated forecasts.
-
-Roadmap lens: Trust is created by evidence: decision rights, escalation rules, audit trail and quality checks.
-
-Audience this matters for: Controller, Finance Risk, Finance Transformation Director.
-
-Bounded next step: If controls and adoption are blocking scale, start with the $750 Diagnostic Pack.
-
-Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
-
-### 2. Controls and governance
-
-A Finance AI roadmap should start where the pain is visible.
-
-CFO pain map: Layer 2 - what drains your team.
-
-Problem to solve: finance stuck reporting the past.
-
-Practical move: rebalance effort from backward-looking production to forward-looking decision support, scenario modelling and risk sensing.
-
-Roadmap lens: Trust is created by evidence: decision rights, escalation rules, audit trail and quality checks.
-
-Audience this matters for: Controller, Finance Risk, Finance Transformation Director.
-
-Bounded next step: If controls and adoption are blocking scale, start with the $750 Diagnostic Pack.
-
-Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
-
-### 3. Controls and governance
+### 1. Programme oversight
 
 When Finance is still dealing with this problem, AI is not the starting point. Workflow design is.
 
@@ -70,15 +34,15 @@ Problem to solve: AI pilots that never reach production.
 
 Practical move: prioritise use cases through value, feasibility, risk, data readiness and adoption effort before funding more pilots.
 
-Roadmap lens: Trust is created by evidence: decision rights, escalation rules, audit trail and quality checks.
+Roadmap lens: Oversight should track adoption health, quality, time saved, controls strengthened and decisions improved.
 
-Audience this matters for: Controller, Finance Risk, Finance Transformation Director.
+Audience this matters for: CFO, Transformation Director, PMO/TMO leader.
 
-Bounded next step: If controls and adoption are blocking scale, start with the $750 Diagnostic Pack.
+Bounded next step: The Diagnostic Pack is the fastest route to pressure-test value, feasibility and governance.
 
 Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
 
-### 4. Programme oversight
+### 2. Programme oversight
 
 One reason AI Finance pilots stall: they do not solve a painful enough Finance problem.
 
@@ -96,7 +60,7 @@ Bounded next step: The Diagnostic Pack is the fastest route to pressure-test val
 
 Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
 
-### 5. Programme oversight
+### 3. Programme oversight
 
 The real Finance AI opportunity is not generic productivity. It is removing the work that drains CFO time and team capacity.
 
@@ -111,6 +75,42 @@ Roadmap lens: Oversight should track adoption health, quality, time saved, contr
 Audience this matters for: CFO, Transformation Director, PMO/TMO leader.
 
 Bounded next step: The Diagnostic Pack is the fastest route to pressure-test value, feasibility and governance.
+
+Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
+
+### 4. Process mining and automation benefits
+
+Before funding another AI Finance pilot, ask whether it will materially reduce a named Finance pain.
+
+CFO pain map: Layer 2 - what drains your team.
+
+Problem to solve: AI pilots that do not become operational capability.
+
+Practical move: define ownership, controls, process redesign and adoption metrics before treating a pilot as transformation.
+
+Roadmap lens: The practical sequence is map the work, understand variation, standardise what matters, then automate stable patterns.
+
+Audience this matters for: Finance Process Owner, GBS Finance, Controller.
+
+Bounded next step: Use the assistant to frame the process question; use the Diagnostic Pack to decide the roadmap and adoption path.
+
+Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
+
+### 5. Process mining and automation benefits
+
+A Finance AI roadmap should start where the pain is visible.
+
+CFO pain map: Layer 3 - what threatens your seat.
+
+Problem to solve: the board sees finance as a cost centre.
+
+Practical move: make Finance AI measurable through better decisions, faster cycle times, stronger controls and visible enterprise value.
+
+Roadmap lens: The practical sequence is map the work, understand variation, standardise what matters, then automate stable patterns.
+
+Audience this matters for: Finance Process Owner, GBS Finance, Controller.
+
+Bounded next step: Use the assistant to frame the process question; use the Diagnostic Pack to decide the roadmap and adoption path.
 
 Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
 
