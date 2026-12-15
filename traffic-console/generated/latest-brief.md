@@ -1,18 +1,18 @@
 # STNM Daily Traffic Brief
 
-Generated: 2026-12-13T23:01:35.323Z
+Generated: 2026-12-15T01:21:06.303Z
 
 ## Theme
 
-Finance operating model
+AI use case prioritisation
 
 ## Buyer Problem
 
-AI changes the work before it changes the organisation chart.
+AI pilot sprawl is creating activity without a clear Finance value case.
 
 ## Proof Angle
 
-The key design question is what moves to automation, what moves to review, and where human judgement remains central.
+Use value, feasibility, risk, data readiness and adoption effort to decide what starts now.
 
 ## Operating Rule
 
@@ -24,43 +24,7 @@ https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
 
 ## Ready Posts
 
-### 1. Finance operating model
-
-One reason AI Finance pilots stall: they do not solve a painful enough Finance problem.
-
-CFO pain map: Layer 1 - what eats your calendar.
-
-Problem to solve: fixing broken formulas.
-
-Practical move: move critical reporting logic out of fragile spreadsheets into controlled data models and reviewed workflows.
-
-Roadmap lens: The key design question is what moves to automation, what moves to review, and where human judgement remains central.
-
-Audience this matters for: CFO, Finance Architecture, Operating Model leader.
-
-Bounded next step: Use the paid diagnostic to turn the operating model question into a sequenced next step.
-
-Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
-
-### 2. Finance operating model
-
-The real Finance AI opportunity is not generic productivity. It is removing the work that drains CFO time and team capacity.
-
-CFO pain map: Layer 1 - what eats your calendar.
-
-Problem to solve: manual data pulls from three systems.
-
-Practical move: sequence data readiness, integration and ownership before promising automation benefits.
-
-Roadmap lens: The key design question is what moves to automation, what moves to review, and where human judgement remains central.
-
-Audience this matters for: CFO, Finance Architecture, Operating Model leader.
-
-Bounded next step: Use the paid diagnostic to turn the operating model question into a sequenced next step.
-
-Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
-
-### 3. Finance operating model
+### 1. AI use case prioritisation
 
 Before funding another AI Finance pilot, ask whether it will materially reduce a named Finance pain.
 
@@ -70,15 +34,15 @@ Problem to solve: firefighting last-minute board requests.
 
 Practical move: build reusable management insight packs with governed source data, clear definitions and rapid scenario support.
 
-Roadmap lens: The key design question is what moves to automation, what moves to review, and where human judgement remains central.
+Roadmap lens: Use value, feasibility, risk, data readiness and adoption effort to decide what starts now.
 
-Audience this matters for: CFO, Finance Architecture, Operating Model leader.
+Audience this matters for: CFO, Finance Transformation Director, FP&A Director.
 
-Bounded next step: Use the paid diagnostic to turn the operating model question into a sequenced next step.
+Bounded next step: If this is a live issue, use the free assistant to sharpen the question, then book the $750 Diagnostic Pack for tailored judgement.
 
 Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
 
-### 4. AI use case prioritisation
+### 2. AI use case prioritisation
 
 A Finance AI roadmap should start where the pain is visible.
 
@@ -96,7 +60,7 @@ Bounded next step: If this is a live issue, use the free assistant to sharpen th
 
 Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
 
-### 5. AI use case prioritisation
+### 3. AI use case prioritisation
 
 When Finance is still dealing with this problem, AI is not the starting point. Workflow design is.
 
@@ -111,6 +75,42 @@ Roadmap lens: Use value, feasibility, risk, data readiness and adoption effort t
 Audience this matters for: CFO, Finance Transformation Director, FP&A Director.
 
 Bounded next step: If this is a live issue, use the free assistant to sharpen the question, then book the $750 Diagnostic Pack for tailored judgement.
+
+Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
+
+### 4. FP&A forecasting and trust
+
+One reason AI Finance pilots stall: they do not solve a painful enough Finance problem.
+
+CFO pain map: Layer 2 - what drains your team.
+
+Problem to solve: no single source of truth.
+
+Practical move: define data ownership, finance definitions and control points before scaling AI-assisted insight.
+
+Roadmap lens: Decision-sensitive use cases need transparent assumptions, challenge points and human ownership.
+
+Audience this matters for: CFO, FP&A Director, Finance Business Partnering leader.
+
+Bounded next step: The Diagnostic Pack helps separate useful augmentation from high-risk automation.
+
+Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
+
+### 5. FP&A forecasting and trust
+
+The real Finance AI opportunity is not generic productivity. It is removing the work that drains CFO time and team capacity.
+
+CFO pain map: Layer 2 - what drains your team.
+
+Problem to solve: FP&A disconnected from operations.
+
+Practical move: connect planning drivers to operational reality so AI improves judgement rather than producing isolated forecasts.
+
+Roadmap lens: Decision-sensitive use cases need transparent assumptions, challenge points and human ownership.
+
+Audience this matters for: CFO, FP&A Director, Finance Business Partnering leader.
+
+Bounded next step: The Diagnostic Pack helps separate useful augmentation from high-risk automation.
 
 Diagnostic Pack: https://calendly.com/gilles-bonelli/applied-ai-coaching-session-clone
 
